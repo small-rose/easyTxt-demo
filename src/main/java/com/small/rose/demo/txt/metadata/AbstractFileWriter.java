@@ -117,7 +117,7 @@ public abstract class AbstractFileWriter extends  FileWriterContext {
     }
 
     @Override
-    protected int getFileRecordSize() {
+    public int getFileRecordSize() {
         return fileRecordSize;
     }
 
@@ -166,17 +166,17 @@ public abstract class AbstractFileWriter extends  FileWriterContext {
     }
 
     @Override
-    protected boolean isTmpBegin() {
+    public boolean isTmpBegin() {
         return false;
     }
 
     @Override
-    protected void setTmpBegin(boolean tmpBegin) {
+    public void setTmpBegin(boolean tmpBegin) {
         this.tmpBegin = tmpBegin && beginEnd ;
     }
 
     @Override
-    protected boolean isTmpEnd() {
+    public boolean isTmpEnd() {
         return false;
     }
 
@@ -190,7 +190,7 @@ public abstract class AbstractFileWriter extends  FileWriterContext {
      * @return
      */
     @Override
-    protected boolean isEndSplitor() {
+    public boolean isEndSplitor() {
         return false;
     }
     @Override
@@ -199,7 +199,7 @@ public abstract class AbstractFileWriter extends  FileWriterContext {
     }
 
     @Override
-    protected String getLineEndSysbol() {
+    public String getLineEndSysbol() {
         return lineEndSysbol;
     }
 
@@ -209,7 +209,7 @@ public abstract class AbstractFileWriter extends  FileWriterContext {
     }
 
     @Override
-    protected boolean isReplaceLingBreak() {
+    public boolean isReplaceLingBreak() {
         return false;
     }
 
